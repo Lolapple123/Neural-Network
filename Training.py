@@ -34,7 +34,7 @@ model = keras.Sequential([
 
 model.summary()
 
-#task4
+
 
 model.compile(
     optimizer="adam",
@@ -61,7 +61,7 @@ print("Test accuracy:", test_accuracy)
 
 
 
-# Task 6: Experiment 2 - 64 hidden neurons
+# Experiment 2 - 64 hidden neurons
 
 model_64 = keras.Sequential([
     keras.Input(shape=(28, 28)),
